@@ -1,0 +1,17 @@
+# Build output
+/build/
+build*/
+cmake-build-*/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.user
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Personal / study notes (kept local, not published)
+STUDY.md
+CV_Points.md

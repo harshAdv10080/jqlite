@@ -1,0 +1,11 @@
+{
+  "users": [
+    { "name": "neo",     "age": 31, "roles": ["admin", "user"] },
+    { "name": "trinity", "age": 29, "roles": ["user"] },
+    { "name": "morpheus","age": 45, "roles": ["admin"] }
+  ],
+  "count": 3,
+  "active": true,
+  "server": { "host": "zion", "port": 8080 },
+  "note": "unicode ok: café 😀\ttabbed"
+}
